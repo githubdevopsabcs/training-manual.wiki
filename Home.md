@@ -20,5 +20,7 @@ Welcome to the training-manual wiki!
 
 1. Add Caption
 ![image](https://github.com/user-attachments/assets/ffa45174-358d-4a79-bf4f-b24db18e295a)
+![image](https://github.com/user-attachments/assets/0cd32283-cad7-4fdd-88db-693543d2e93c)
+
 
 
