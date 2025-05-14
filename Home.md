@@ -3,6 +3,7 @@ Welcome to the training-manual wiki!
 # References
 
 1. [Teacher Videos](https://github.com/ps-resources/es-offerings-assets/discussions/23)
+1. [Decks](https://microsoft-my.sharepoint.com/my?id=%2Fpersonal%2Femknafo%5Fmicrosoft%5Fcom%2FDocuments%2FDevOps%2FGitHub%20Training&FolderCTID=0x012000E0053B767023964EAB65D1CC72ECB83D)
 
 # Prerequisites
 
