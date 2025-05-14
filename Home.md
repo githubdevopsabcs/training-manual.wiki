@@ -5,6 +5,7 @@ Welcome to the training-manual wiki!
 # Teaching Guides
 
 1. [GitHub Actions Fundamentals #16](https://github.com/ps-resources/es-offerings-assets/discussions/16)
+1. [GitHub Admin Training (GHEC) #21](https://github.com/ps-resources/es-offerings-assets/discussions/21)
 
 # Training Wikis
 
