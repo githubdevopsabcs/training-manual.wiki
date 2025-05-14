@@ -1,5 +1,9 @@
 Welcome to the training-manual wiki!
 
+# References
+
+1. [Teacher Videos](https://github.com/ps-resources/es-offerings-assets/discussions/27)
+
 # Prerequisites
 
 1. GitHub.com account
