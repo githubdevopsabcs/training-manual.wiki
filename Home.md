@@ -1,5 +1,7 @@
 Welcome to the training-manual wiki!
 
+2-day workshops -- 3 hours per day
+
 # Training
 
 1. [Developer](https://github.com/githubdevopsabcs/training-manual/wiki/GitHub-Developer-Training)
