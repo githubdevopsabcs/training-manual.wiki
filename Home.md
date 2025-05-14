@@ -8,6 +8,7 @@ Welcome to the training-manual wiki!
 ![image](https://github.com/user-attachments/assets/fcfe1028-0d13-4e86-a174-6f6831f3b453)
 
 1. [Open Door - GitHubSchool](https://github.com/githubschool/open-door)
+1. [GitHub ABCs - More Advanced Developer](https://github.com/githubdevopsabcs/gh-abcs-developer)
 
 
 # Prerequisites
