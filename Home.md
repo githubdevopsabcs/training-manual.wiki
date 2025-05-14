@@ -16,3 +16,9 @@ Welcome to the training-manual wiki!
 1. git https://www.git-scm.com
 1. Training Manual: https://githubtraining.github.io/training-manual/#/ PDF or [Getting Ready Fo Class](https://githubtraining.github.io/training-manual/#/01_getting_ready_for_class)
 
+# Activities
+
+1. Add Caption
+![image](https://github.com/user-attachments/assets/ffa45174-358d-4a79-bf4f-b24db18e295a)
+
+
