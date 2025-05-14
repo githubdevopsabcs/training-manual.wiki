@@ -5,6 +5,9 @@ Welcome to the training-manual wiki!
 1. [Teacher Videos](https://github.com/ps-resources/es-offerings-assets/discussions/23)
 1. [Decks](https://microsoft-my.sharepoint.com/my?id=%2Fpersonal%2Femknafo%5Fmicrosoft%5Fcom%2FDocuments%2FDevOps%2FGitHub%20Training&FolderCTID=0x012000E0053B767023964EAB65D1CC72ECB83D)
 
+![image](https://github.com/user-attachments/assets/fcfe1028-0d13-4e86-a174-6f6831f3b453)
+
+
 # Prerequisites
 
 1. GitHub.com account
