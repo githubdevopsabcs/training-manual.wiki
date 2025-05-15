@@ -4,7 +4,7 @@ Welcome to the training-manual wiki!
 
 # Teaching Guides
 
-1. [GHAS Developer Training #27](https://github.com/ps-resources/es-offerings-assets/discussions/27)
+1. [GHAS Developer Training #27](https://github.com/ps-resources/es-offerings-assets/discussions/27) OR [ALTERNATE](https://github.com/devopsabcs-engineering/gh-abcs-developer-emmanuelknafo)
 1. [GitHub Admin Training (GHEC) #21](https://github.com/ps-resources/es-offerings-assets/discussions/21)
 1. [GitHub Actions Fundamentals #16](https://github.com/ps-resources/es-offerings-assets/discussions/16)
 
