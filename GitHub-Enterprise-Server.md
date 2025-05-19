@@ -14,4 +14,10 @@
 1. will take a very long time
 ![image](https://github.com/user-attachments/assets/a1e76be4-f8c4-4ce0-bf7a-37baaf49c09e)
 
+### Create admin account
+
+1. again
+![image](https://github.com/user-attachments/assets/2574d870-9dba-4828-bdbd-37cfb71e5176)
+
+
 
