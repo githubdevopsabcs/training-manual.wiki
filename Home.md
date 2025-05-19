@@ -2,6 +2,8 @@ Welcome to the training-manual wiki!
 
 2-day workshops -- 3 hours per day
 
+[All Template Repositories](https://github.com/orgs/githubdevopsabcs/repositories?q=visibility%3Apublic+archived%3Afalse)
+
 # Completed Labs
 
 1. [Developer](https://github.com/devopsabcs-engineering/gh-abcs-developer-emmanuelknafo)
