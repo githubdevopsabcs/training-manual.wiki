@@ -1,3 +1,9 @@
 # Trial
 
 ![image](https://github.com/user-attachments/assets/949e9f6c-dda6-441e-96be-1db5127fd5a7)
+
+## Prerequisites
+
+1. need 64GB of RAM in hyper-v
+<img width="817" alt="image" src="https://github.com/user-attachments/assets/bbaa6d84-914f-4621-a146-e5b482052534" />
+
