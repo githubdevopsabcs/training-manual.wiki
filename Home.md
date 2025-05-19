@@ -3,6 +3,8 @@ Welcome to the training-manual wiki!
 2-day workshops -- 3 hours per day
 
 [All Template Repositories](https://github.com/orgs/githubdevopsabcs/repositories?q=visibility%3Apublic+archived%3Afalse)
+![image](https://github.com/user-attachments/assets/4058e742-7b7b-49b3-b2be-ebaff4d01178)
+
 
 # Completed Labs
 
