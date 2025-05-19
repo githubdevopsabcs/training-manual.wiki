@@ -2,6 +2,13 @@ Welcome to the training-manual wiki!
 
 2-day workshops -- 3 hours per day
 
+# Completed Labs
+
+1. [Developer](https://github.com/devopsabcs-engineering/gh-abcs-developer-emmanuelknafo)
+![image](https://github.com/user-attachments/assets/eb0575be-a012-424a-aca6-193a5089bb21)
+1. [Admin]()
+1. [Actions]()
+
 # Teaching Guides
 
 1. [GHAS Developer Training #27](https://github.com/ps-resources/es-offerings-assets/discussions/27) OR [ALTERNATE](https://github.com/devopsabcs-engineering/gh-abcs-developer-emmanuelknafo)
