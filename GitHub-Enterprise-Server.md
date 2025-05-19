@@ -18,6 +18,9 @@
 
 1. again
 ![image](https://github.com/user-attachments/assets/2574d870-9dba-4828-bdbd-37cfb71e5176)
+1. then
+![image](https://github.com/user-attachments/assets/01251755-a637-4d56-90cd-3837c6f60547)
+
 
 
 
