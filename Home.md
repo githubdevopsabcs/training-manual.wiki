@@ -10,7 +10,8 @@ Welcome to the training-manual wiki!
 
 1. [Developer](https://github.com/devopsabcs-engineering/gh-abcs-developer-emmanuelknafo)
 ![image](https://github.com/user-attachments/assets/eb0575be-a012-424a-aca6-193a5089bb21)
-1. [Admin]()
+1. [Admin](https://github.com/devopsabcs-engineering/gh-abcs-admin-emmanuelknafo)
+![image](https://github.com/user-attachments/assets/e0f8f1c4-7a72-4076-912f-24aedcf275c4)
 1. [Actions]()
 
 # Teaching Guides
