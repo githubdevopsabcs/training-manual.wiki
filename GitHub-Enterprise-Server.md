@@ -188,3 +188,8 @@ sudo certbot certonly --manual --preferred-challenges dns --key-type rsa -d gith
 
 ---
 
+# It Works
+
+the cert
+![image](https://github.com/user-attachments/assets/b917bef2-6f24-47b2-9078-152f1e986b77)
+
