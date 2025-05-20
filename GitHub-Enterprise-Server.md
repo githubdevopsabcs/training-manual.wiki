@@ -38,6 +38,12 @@
 1. standard actions source code
 ![image](https://github.com/user-attachments/assets/4bb59acd-defc-4d7d-86dc-b1011a2e1199)
 
+### security actions
+
+1. in the other organization
+![image](https://github.com/user-attachments/assets/126e2621-f327-4937-affb-c68814010d3f)
+
+
 
 
 
