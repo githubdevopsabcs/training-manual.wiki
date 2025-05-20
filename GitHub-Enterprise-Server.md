@@ -48,6 +48,18 @@
 1. to connect onprem to GEC
 ![image](https://github.com/user-attachments/assets/de9d0764-6764-43c2-a8c1-10f6d7948ece)
 
+## Storage
+
+### On Prem
+
+1. disks
+![image](https://github.com/user-attachments/assets/f3703124-4e97-4625-b5aa-ebd82bc3a9c6)
+
+### In the cloud
+
+1. on azure storage
+![image](https://github.com/user-attachments/assets/d4750175-37a5-4c66-b774-01d414165025)
+
 
 
 
