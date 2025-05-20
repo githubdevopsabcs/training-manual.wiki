@@ -103,6 +103,9 @@ ssh -p 122 admin@github.devopsabcs.com
 
 1. pipes now green
 ![image](https://github.com/user-attachments/assets/85ded473-187d-4411-a36b-454e48ab5ec0)
+1. all later runs are green
+![image](https://github.com/user-attachments/assets/58c9c6cc-53d6-4b8a-9d2a-98ba8a0559cb)
+
 
 
 
