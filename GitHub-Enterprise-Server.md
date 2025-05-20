@@ -62,6 +62,12 @@
 1. packages will be stored here:
 ![image](https://github.com/user-attachments/assets/bb1fbda4-510b-427d-833d-6791bd6e60e9)
 
+## Install Runners
+
+1. on windows
+![image](https://github.com/user-attachments/assets/4a1f306f-c113-4b7d-b579-1a611253f2dc)
+
+
 
 
 
