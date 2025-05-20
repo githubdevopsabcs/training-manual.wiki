@@ -199,3 +199,35 @@ SAN with wildcard
 ## Try package pipeline again
 
 ![image](https://github.com/user-attachments/assets/4503cc57-73db-447d-9cb1-437e7db8710c)
+
+## getting 403 but no cert issue
+
+```
+npm notice
+npm notice package: second-repo@1.0.0
+npm notice Tarball Contents
+npm notice 1.2kB .github/workflows/ci.yml
+npm notice 797B .github/workflows/release-package.yml
+npm notice 13B README.md
+npm notice 31B index.js
+npm notice 450B package.json
+npm notice Tarball Details
+npm notice name: second-repo
+npm notice version: 1.0.0
+npm notice filename: second-repo-1.0.0.tgz
+npm notice package size: 1.3 kB
+npm notice unpacked size: 2.5 kB
+npm notice shasum: b461c6fd93[8](https://github.devopsabcs.com/devopsabcs-ges/second-repo/actions/runs/23/job/36#step:5:9)b5b362c295a0700faf1f788d4a9ea
+npm notice integrity: sha512-PieLJoTBExHK4[...]hkDAxKURXJ/Hw==
+npm notice total files: 5
+npm notice
+npm notice Publishing to https://npm.github.devopsabcs.com/ with tag latest and default access
+npm error code E403
+npm error 403 403 Forbidden - PUT https://github.devopsabcs.com/login?return_to=https%3A%2F%2Fgithub.devopsabcs.com%2Fsecond-repo
+npm error 403 In most cases, you or one of your dependencies are requesting
+npm error 403 a package version that is forbidden by your security policy, or
+npm error 403 on a server you do not have access to.
+npm error A complete log of this run can be found in: C:\WINDOWS\ServiceProfiles\NetworkService\AppData\Local\npm-cache\_logs\2025-05-20T20_23_43_[12](https://github.devopsabcs.com/devopsabcs-ges/second-repo/actions/runs/23/job/36#step:5:13)5Z-debug-0.log
+Error: Process completed with exit code 1.
+0s
+```
