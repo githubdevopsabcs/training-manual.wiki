@@ -234,3 +234,10 @@ Error: Process completed with exit code 1.
 ![image](https://github.com/user-attachments/assets/d43fcae8-1e79-4a13-bd43-1c879784202d)
 
 doc can be found here: https://docs.github.com/en/enterprise-server@3.17/admin/configuring-packages/getting-started-with-github-packages-for-your-enterprise
+
+# All depends on subdomain isolation
+
+https://docs.github.com/en/enterprise-server@3.16/packages/working-with-a-github-packages-registry/working-with-the-npm-registry
+
+We have it off:
+![image](https://github.com/user-attachments/assets/13f47128-4bf2-4f48-88dc-6bec669a90f2)
