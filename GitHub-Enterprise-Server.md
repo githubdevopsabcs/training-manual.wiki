@@ -231,3 +231,4 @@ npm error A complete log of this run can be found in: C:\WINDOWS\ServiceProfiles
 Error: Process completed with exit code 1.
 0s
 ```
+![image](https://github.com/user-attachments/assets/d43fcae8-1e79-4a13-bd43-1c879784202d)
