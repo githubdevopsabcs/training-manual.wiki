@@ -21,6 +21,10 @@
 1. then
 ![image](https://github.com/user-attachments/assets/01251755-a637-4d56-90cd-3837c6f60547)
 
+### set up first org
+
+1. such as
+![image](https://github.com/user-attachments/assets/d15df33d-dc44-4cfe-b93b-8ba4c5f18a5a)
 
 
 
