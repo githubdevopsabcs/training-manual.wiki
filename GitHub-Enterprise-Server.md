@@ -172,6 +172,8 @@ According to [[DigitalOcean's tutorial](https://www.digitalocean.com/community/t
      ```bash
      sudo certbot -d "*.example.com" --manual --preferred-challenges dns certonly
      ```
+![image](https://github.com/user-attachments/assets/84867f2a-7b26-41b7-833f-85822b64044c)
+
    - You’ll be prompted to add a TXT record to your DNS.
 
 4. **Automation**:
