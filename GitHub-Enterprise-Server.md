@@ -79,6 +79,9 @@ fatal: unable to access 'https://github.devopsabcs.com/devopsabcs-ges/first-on-p
 ## ssh to management console
 
 1. as
+```Bash
+ssh -p 122 admin@github.devopsabcs.com
+```
 ![image](https://github.com/user-attachments/assets/b5051768-e1a7-4159-a76b-8ff28b862e5e)
 
 
