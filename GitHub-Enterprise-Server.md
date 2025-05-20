@@ -87,6 +87,12 @@ ssh -p 122 admin@github.devopsabcs.com
 ![image](https://github.com/user-attachments/assets/1b74e95d-81c6-4f2e-b684-b7fb12a3e0b2)
 1. can try https://docs.github.com/en/enterprise-server@3.17/admin/configuring-settings/hardening-security-for-your-enterprise/configuring-tls
 
+## request letsencrypt cert
+
+1. may need to fix firewall
+![image](https://github.com/user-attachments/assets/363d1c64-12d4-464c-8828-c2f348cb1df8)
+
+
 
 
 
