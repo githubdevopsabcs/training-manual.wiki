@@ -26,5 +26,11 @@
 1. such as
 ![image](https://github.com/user-attachments/assets/d15df33d-dc44-4cfe-b93b-8ba4c5f18a5a)
 
+### create your first repo
+
+1. as
+![image](https://github.com/user-attachments/assets/aa28f07c-b46f-44ff-a6e4-226501079d0d)
+
+
 
 
