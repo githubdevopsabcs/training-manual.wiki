@@ -43,6 +43,12 @@
 1. in the other organization
 ![image](https://github.com/user-attachments/assets/126e2621-f327-4937-affb-c68814010d3f)
 
+## GitHub Connect
+
+1. to connect onprem to GEC
+![image](https://github.com/user-attachments/assets/de9d0764-6764-43c2-a8c1-10f6d7948ece)
+
+
 
 
 
