@@ -76,6 +76,12 @@ fatal: unable to access 'https://github.devopsabcs.com/devopsabcs-ges/first-on-p
 ```
 ![image](https://github.com/user-attachments/assets/ad9ea1f1-e9fc-4aa7-82ba-8ff22de3b389)
 
+## ssh to management console
+
+1. as
+![image](https://github.com/user-attachments/assets/b5051768-e1a7-4159-a76b-8ff28b862e5e)
+
+
 
 
 
