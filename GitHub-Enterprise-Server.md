@@ -241,3 +241,9 @@ https://docs.github.com/en/enterprise-server@3.16/packages/working-with-a-github
 
 We have it off:
 ![image](https://github.com/user-attachments/assets/13f47128-4bf2-4f48-88dc-6bec669a90f2)
+
+1. now we
+```PowerShell
+npm login --scope=@devopsabcs-ges --auth-type=legacy --registry=https://github.devopsabcs.com/_registry/npm/
+```
+![image](https://github.com/user-attachments/assets/4d2a29c7-adff-4375-8900-e815abab23d2)
