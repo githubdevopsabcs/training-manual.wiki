@@ -91,6 +91,9 @@ ssh -p 122 admin@github.devopsabcs.com
 
 1. may need to fix firewall
 ![image](https://github.com/user-attachments/assets/363d1c64-12d4-464c-8828-c2f348cb1df8)
+1. request tls cert
+![image](https://github.com/user-attachments/assets/9b4a7f19-222f-49a0-9604-5f2abe6abece)
+
 
 
 
