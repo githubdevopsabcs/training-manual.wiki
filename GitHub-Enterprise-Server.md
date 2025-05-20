@@ -69,6 +69,12 @@
 1. register the runner
 ![image](https://github.com/user-attachments/assets/38049cfb-c127-4b56-8853-c32547fee0bf)
 
+# Troubleshooting
+
+```
+fatal: unable to access 'https://github.devopsabcs.com/devopsabcs-ges/first-on-prem-repo/': SSL certificate problem: self-signed certificate
+```
+![image](https://github.com/user-attachments/assets/ad9ea1f1-e9fc-4aa7-82ba-8ff22de3b389)
 
 
 
