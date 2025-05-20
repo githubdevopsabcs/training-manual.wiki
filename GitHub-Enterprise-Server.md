@@ -99,6 +99,12 @@ ssh -p 122 admin@github.devopsabcs.com
 1. like with Digicert
 ![image](https://github.com/user-attachments/assets/ba678cb4-a70c-4b78-85f2-44546cfb1539)
 
+## pipelines should now be green
+
+1. pipes now green
+![image](https://github.com/user-attachments/assets/85ded473-187d-4411-a36b-454e48ab5ec0)
+
+
 
 
 
