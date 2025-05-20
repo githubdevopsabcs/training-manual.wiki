@@ -94,6 +94,12 @@ ssh -p 122 admin@github.devopsabcs.com
 1. request tls cert
 ![image](https://github.com/user-attachments/assets/9b4a7f19-222f-49a0-9604-5f2abe6abece)
 
+## cert trust issue now resolved
+
+1. like with Digicert
+![image](https://github.com/user-attachments/assets/ba678cb4-a70c-4b78-85f2-44546cfb1539)
+
+
 
 
 
