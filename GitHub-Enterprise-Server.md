@@ -85,6 +85,7 @@ ssh -p 122 admin@github.devopsabcs.com
 ![image](https://github.com/user-attachments/assets/b5051768-e1a7-4159-a76b-8ff28b862e5e)
 1. should work
 ![image](https://github.com/user-attachments/assets/1b74e95d-81c6-4f2e-b684-b7fb12a3e0b2)
+1. can try https://docs.github.com/en/enterprise-server@3.17/admin/configuring-settings/hardening-security-for-your-enterprise/configuring-tls
 
 
 
