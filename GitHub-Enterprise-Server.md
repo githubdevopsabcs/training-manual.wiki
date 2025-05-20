@@ -111,6 +111,12 @@ ssh -p 122 admin@github.devopsabcs.com
 1. as seen in management console
 ![image](https://github.com/user-attachments/assets/cb486819-dd79-4a0d-8d47-da4611654733)
 
+## multi-san needed for packages
+
+https://docs.github.com/en/enterprise-server@3.17/packages/quickstart
+https://community.letsencrypt.org/t/hostname-ip-does-not-match-certificates-altnames/210780
+
+
 
 
 
