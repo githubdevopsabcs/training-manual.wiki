@@ -232,3 +232,5 @@ Error: Process completed with exit code 1.
 0s
 ```
 ![image](https://github.com/user-attachments/assets/d43fcae8-1e79-4a13-bd43-1c879784202d)
+
+doc can be found here: https://docs.github.com/en/enterprise-server@3.17/admin/configuring-packages/getting-started-with-github-packages-for-your-enterprise
