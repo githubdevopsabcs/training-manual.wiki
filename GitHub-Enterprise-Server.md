@@ -176,6 +176,9 @@ According to [[DigitalOcean's tutorial](https://www.digitalocean.com/community/t
 
    - You’ll be prompted to add a TXT record to your DNS.
 
+![image](https://github.com/user-attachments/assets/71e8a9d6-338f-4a39-988a-0ad8ad080ca7)
+
+
 4. **Automation**:
    - For production, automate renewals using DNS plugins or scripts (e.g., `certbot-dns-route53`, `certbot-dns-cloudflare`, or `posh-ACME` for PowerShell).
 
