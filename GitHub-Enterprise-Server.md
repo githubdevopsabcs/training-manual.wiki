@@ -106,6 +106,12 @@ ssh -p 122 admin@github.devopsabcs.com
 1. all later runs are green
 ![image](https://github.com/user-attachments/assets/58c9c6cc-53d6-4b8a-9d2a-98ba8a0559cb)
 
+## letsencrypt cert
+
+1. as seen in management console
+![image](https://github.com/user-attachments/assets/cb486819-dd79-4a0d-8d47-da4611654733)
+
+
 
 
 
