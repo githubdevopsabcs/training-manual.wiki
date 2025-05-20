@@ -66,7 +66,8 @@
 
 1. on windows
 ![image](https://github.com/user-attachments/assets/4a1f306f-c113-4b7d-b579-1a611253f2dc)
-
+1. register the runner
+![image](https://github.com/user-attachments/assets/38049cfb-c127-4b56-8853-c32547fee0bf)
 
 
 
