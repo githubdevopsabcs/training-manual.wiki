@@ -59,6 +59,9 @@
 
 1. on azure storage
 ![image](https://github.com/user-attachments/assets/d4750175-37a5-4c66-b774-01d414165025)
+1. packages will be stored here:
+![image](https://github.com/user-attachments/assets/bb1fbda4-510b-427d-833d-6791bd6e60e9)
+
 
 
 
