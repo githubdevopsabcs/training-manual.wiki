@@ -247,3 +247,10 @@ We have it off:
 npm login --scope=@devopsabcs-ges --auth-type=legacy --registry=https://github.devopsabcs.com/_registry/npm/
 ```
 ![image](https://github.com/user-attachments/assets/4d2a29c7-adff-4375-8900-e815abab23d2)
+
+# First successful package pushed
+
+## nuget
+
+![image](https://github.com/user-attachments/assets/250d76e0-69a6-4d22-b725-29312985c4fb)
+
