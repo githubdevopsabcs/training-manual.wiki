@@ -273,3 +273,8 @@ Equipped with * certificate we will check
 
 ![image](https://github.com/user-attachments/assets/93aa239e-a151-42ca-b445-204adbb60090)
 ![image](https://github.com/user-attachments/assets/ea9906d4-ddb6-4dfb-9e35-c18607919676)
+
+# Push to GitHub Docker Registry
+
+works!!
+![image](https://github.com/user-attachments/assets/7a0229cc-37ad-4c3b-af3d-0dc38505b88c)
