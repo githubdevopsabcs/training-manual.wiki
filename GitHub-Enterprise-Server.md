@@ -264,4 +264,9 @@ finally see it in azure storage
 ![image](https://github.com/user-attachments/assets/df9e6ebd-2447-48ec-8392-2ba9415329c8)
 ![image](https://github.com/user-attachments/assets/134716e0-e072-4539-acf5-7bd261094615)
 
+# Enable Subdomain Isolation
+
+Equipped with * certificate we will check
+![image](https://github.com/user-attachments/assets/4546785d-e6ce-49f7-86fc-99ef4e2cc1a6)
+
 
