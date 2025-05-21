@@ -258,3 +258,7 @@ npm login --scope=@devopsabcs-ges --auth-type=legacy --registry=https://github.d
 
 ![image](https://github.com/user-attachments/assets/4351e087-98cb-43a1-aee8-9b15aa0de3e2)
 
+finally see it in azure storage
+![image](https://github.com/user-attachments/assets/df9e6ebd-2447-48ec-8392-2ba9415329c8)
+
+
