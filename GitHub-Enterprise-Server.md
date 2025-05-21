@@ -251,7 +251,9 @@ npm login --scope=@devopsabcs-ges --auth-type=legacy --registry=https://github.d
 # First successful package pushed
 
 ## nuget
-
+```
+dotnet nuget push .\bin\Release\dotnet-project.1.0.0.nupkg --source "github"
+```
 ![image](https://github.com/user-attachments/assets/250d76e0-69a6-4d22-b725-29312985c4fb)
 
 ![image](https://github.com/user-attachments/assets/2430d0aa-67c8-4948-94df-25484aebc89b)
@@ -260,5 +262,6 @@ npm login --scope=@devopsabcs-ges --auth-type=legacy --registry=https://github.d
 
 finally see it in azure storage
 ![image](https://github.com/user-attachments/assets/df9e6ebd-2447-48ec-8392-2ba9415329c8)
+![image](https://github.com/user-attachments/assets/134716e0-e072-4539-acf5-7bd261094615)
 
 
