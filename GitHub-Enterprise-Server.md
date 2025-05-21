@@ -269,4 +269,8 @@ finally see it in azure storage
 Equipped with * certificate we will check
 ![image](https://github.com/user-attachments/assets/4546785d-e6ce-49f7-86fc-99ef4e2cc1a6)
 
+## works like a charm with local repo and cross repo
+
+![image](https://github.com/user-attachments/assets/93aa239e-a151-42ca-b445-204adbb60090)
+
 
