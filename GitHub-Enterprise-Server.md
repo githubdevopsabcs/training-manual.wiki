@@ -256,4 +256,5 @@ npm login --scope=@devopsabcs-ges --auth-type=legacy --registry=https://github.d
 
 ![image](https://github.com/user-attachments/assets/2430d0aa-67c8-4948-94df-25484aebc89b)
 
+![image](https://github.com/user-attachments/assets/4351e087-98cb-43a1-aee8-9b15aa0de3e2)
 
